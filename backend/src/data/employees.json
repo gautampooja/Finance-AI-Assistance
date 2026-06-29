@@ -1,0 +1,14 @@
+[
+  {
+    "employeeId": "EMP001",
+    "name": "John Doe",
+    "department": "Engineering",
+    "password": "123456"
+  },
+  {
+    "employeeId": "EMP002",
+    "name": "Alice",
+    "department": "HR",
+    "password": "123456"
+  }
+]
