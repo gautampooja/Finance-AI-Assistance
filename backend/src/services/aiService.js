@@ -9,7 +9,7 @@ exports.askAI = async (prompt) => {
     const response =
         await client.chat.completions.create({
 
-            model: "gpt-4.1",
+            model: "gpt-3.5-turbo",
 
             messages: [
 
